@@ -1,0 +1,6 @@
+:HL["/gym-beast/_next/static/chunks/17oj1gmsisjwt.css","style"]
+:HC["/",""]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"exerciseId","t":"d","k":"custom-9","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"lift","h":96,"c":"$Q2"}]]
+0:{"b":"m7C1vHMq5t_MVMNs6hfpo","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
