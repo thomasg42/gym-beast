@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fbaseline\u002F[muscle]","\u002Flift\u002F[exerciseId]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
